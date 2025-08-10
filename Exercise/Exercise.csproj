@@ -7,4 +7,16 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Remove="Exer_11_20.cs" />
+    <Compile Remove="Exer_1_10.cs" />
+    <Compile Remove="Exer_21_30.cs" />
+    <Compile Remove="Exer_31_40.cs" />
+    <Compile Remove="Exer_41_50.cs" />
+    <Compile Remove="Exer_51_60.cs" />
+    <Compile Remove="Exer_61_70.cs" />
+    <Compile Remove="Exer_71_80.cs" />
+    <Compile Remove="Program.cs" />
+  </ItemGroup>
+
 </Project>
